@@ -1,0 +1,842 @@
+* {
+    border: 0;
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+
+  
+
+    }
+
+html {
+    scroll-behavior: smooth;
+
+
+}
+body{
+    width: 100%;
+    /* border: 2px solid green; */
+    padding: 0px;
+      font-family: "Poppins", sans-serif;
+
+}
+
+.container {
+      padding: 0px;
+    width: 100%;
+     
+  
+}
+
+.hero-section {
+
+    position: relative;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+   background-image: url(./img23/br11.png);
+    height: 70rem;
+    /* border: 2px solid red; */
+}
+
+.nav {
+    background-color: white;
+    opacity: 0.8;
+    z-index: 999;
+    position: fixed;
+    top: 0;
+    left: 0;
+
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    /* border: 2px solid red; */
+    padding: 5px 15px;
+    color: black;
+    padding-bottom: 20px;
+    opacity: 100%;
+    /* animation: navOpen 1.2s ease; */
+    box-shadow:5px 5px 10px gray;
+}
+.hero-section .nav .list a{
+    transition-duration: 0.5s;
+    
+    transform-style:ease;
+}
+
+
+.nav h1 {
+    font-size: 2.4rem;
+    /* font-family: "jost"; */
+    letter-spacing: -0.18rem;
+    font-weight: 800;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    transition: 0.4s;
+
+}
+
+.nav div {
+    list-style: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 25px;
+
+}
+
+.nav div a {
+    text-decoration: none;
+    color: black;
+    font-size: 1.1rem;
+    font-weight: 600;
+    cursor: pointer;
+}
+.nav div a{
+    cursor: pointer;
+}
+.nav div a:hover{
+    color: rgb(254, 57, 57);
+}
+
+.nav .menu-list{
+    font-size: 2rem;
+    display: none;
+    padding-top: 7px;
+    /* border: 2px solid red; */
+    font-size: 3.5rem;
+
+}
+.nav .menu-list input{
+    display: none;
+}
+
+
+.hero {
+    display: flex;
+   /* border: 2px solid red; */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100%;
+    /* width: 100%; */
+    /* overflow: hidden; */
+
+}
+
+.hero-inside {
+    margin-top: -50px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 0px;
+    position: relative;
+    width: 100%;
+ height: 500px;
+    /* border:2px solid red; */
+}
+
+.hero img {
+    width: 32.5rem;
+    display: block;
+
+
+}
+
+
+
+.hero img:nth-child(1) {
+    position: absolute;
+    top: 0px;
+    /* border: 2px solid red; */
+
+    width: 37rem;
+     animation: forImage 1.5s ease;
+} 
+@keyframes forImage  {
+  from{
+    transform: scale(0.7);
+    opacity: 0.7;
+  }    
+  to{
+    transform: scale(1);
+    opacity: 1;
+  }
+} 
+
+
+@keyframes moveDown {
+    from {
+        transform: translateY(0px);
+    }
+
+    to {
+        transform: translateY(8px);
+    }
+
+}
+.hero img:nth-child(2) {
+    position: absolute;
+    top: 170px;
+    width: 37rem;
+    animation: moveDown 3s infinite alternate ease-in-out;
+
+}
+
+
+.hero button {
+    position: absolute;
+    bottom: 60px;
+    padding: 15px 20px;
+    color: white;
+    background-color: rgb(254, 57, 57);
+    font-weight: 700;
+    font-size: 1.2rem;
+    border-radius: 30px;
+    transition-duration: 0.5s;
+    
+    transform-style: flat;
+
+}
+
+
+.hero button:hover {
+    background-color: transparent;
+    border: 0.3px solid white;
+}
+
+.hero button:hover {
+    cursor: pointer;
+}
+
+
+
+/* top hero completed */
+
+
+.about-section {
+    width: 100%;
+    padding: 7rem 0rem;
+    display: flex;
+ 
+}
+
+.about-section .image {
+    width: 50%;
+    height: 50%;
+}
+
+.about-section img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+
+    border-radius: 20px;
+    display: block;
+
+}
+
+.about-inner {
+  animation: zoomEffect 1.2s ease;
+}
+.info{
+animation: zoomEffect linear;
+    animation-timeline: view();
+    animation-range: entry 0% cover 40%;
+        animation-fill-mode:backwards;
+}
+
+@keyframes zoomEffect {
+
+    from {
+        transform: scale(0.7);
+        opacity: 0;
+    }
+
+    to {
+        transform: scale(1);
+        opacity: 1;
+    }
+}
+
+.about {
+
+    padding: 3rem 0rem;
+    width: 50%;
+    display: flex;
+    align-items: center;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+.about-section .about-inner {
+
+    display: flex;
+    width: 100%;
+    flex-direction: column;
+    gap: 2rem;
+
+}
+
+.about-inner h1 {
+    font-size: 4rem;
+    list-style: 1rem;
+    letter-spacing: -0.18rem;
+}
+
+.about-inner p {
+    font-size: 1.1rem;
+    color: rgb(114, 111, 111);
+}
+
+.about-inner .two {
+    font-weight: 1000;
+    color: rgb(114, 111, 111);
+}
+
+.about-inner button {
+    align-self: flex-start;
+    padding: 7px 15px;
+    color: white;
+    background-color: black;
+    border-radius: 30px;
+    font-weight: 500;
+}
+
+
+/* about completed */
+
+
+.special-offers {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+
+    align-items: center;
+    gap: 1.5rem;
+    padding: 2rem 0rem;
+}
+
+.special-offers h1 {
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-size: 3rem;
+    align-self: flex-start;
+    padding: 0rem 1rem;
+
+}
+
+.both {
+    display: flex;
+    width: 100%;
+    flex-direction: row;
+    justify-content: center;
+}
+
+.left {
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    padding: 3rem 1rem 3rem 4rem;
+}
+
+.left .new {
+    align-self: flex-start;
+    padding: 5px 20px;
+    background-color: rgb(254, 57, 57);
+    color: white;
+    font-weight: 700;
+    border-radius: 20px;
+
+}
+
+.left img {
+    width: 90%;
+
+}
+
+.left .name {
+    font-size: 2.5rem;
+
+}
+
+.left .buttons {
+    width: 100%;
+    display: flex;
+    gap: 20px;
+}
+
+
+
+.left .buttons button {
+    padding: 5px 25px;
+    border-radius: 20px;
+    background-color: transparent;
+    border: 1px solid gray;
+    color: rgb(80, 78, 78);
+    font-weight: 300;
+    cursor: pointer;
+
+}
+
+.left p {
+    letter-spacing: 1.23px;
+    width: 100%;
+    line-height: 2rem;
+
+}
+
+.price {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 0rem;
+
+}
+
+.price h1 {
+    font-size: 3.1rem;
+    font-weight: 1000;
+}
+
+.price button {
+    padding: 5px 20px;
+    color: white;
+    background-color: black;
+    border-radius: 20px;
+    font-weight: 700;
+    font-size: 1.0rem;
+}
+
+.right {
+    width: 50%;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+    padding: 1rem 2rem 1rem 0rem;
+}
+
+.right div {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 1.4rem;
+
+    background-color: #FBF6F8;
+    border-radius: 30px;
+}
+
+.right div h1 {
+    font-size: 1.3rem;
+    text-align: center;
+    width: 100%;
+}
+
+.right div p {
+    padding: 5px 15px;
+    background-color: rgb(254, 57, 57);
+    border: none;
+    color: white;
+    font-weight: 700;
+    font-size: 1.5rem;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+.right div button {
+    background-color: transparent;
+    font-weight: 700;
+
+}
+
+
+
+.amazing-offer {
+    width: 100%;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    background-color: black;
+    color: white;
+    padding: 2rem 0rem;
+    margin-top: 4rem;
+}
+.amazing-offer .down{
+    display: flex;
+    grid-column: span 2;
+    width: 100%;
+}
+
+.info {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    justify-content: center;
+    align-items: left;
+
+    padding: 3rem 1rem 3rem 4rem;
+    /* border: 2px solid red; */
+
+}
+
+.info h1 {
+    font-size: 3rem;
+}
+
+.amazing-offer img {
+    width: 100%;
+}
+.amazing-offer .down-1{
+    display: flex;
+    width: 100%;
+
+     grid-column: span 2;
+}
+
+.amazing-offer .info h1{
+    /* border: 2px solid red; */
+    width: 100%;
+    font-size: 2.5rem;
+}
+.info .first {
+    align-self: flex-start;
+    padding: 5px 20px;
+    background-color: rgb(254, 57, 57);
+    color: white;
+    font-weight: 700;
+    border-radius: 20px;
+}
+
+.info .last {
+    align-self: flex-start;
+    padding: 1.1rem 3.0rem;
+    background-color: transparent;
+    color: white;
+    font-size: 1.3rem;
+    border: 2px solid white;
+    font-weight: 1000;
+    border-radius: 40px;
+    cursor: pointer;
+    transition: 0.7s ease;
+}
+.info .last:hover{
+    background-color:rgb(254, 57, 57) ;
+    border-color: black;
+}
+
+
+.menu {
+    display: flex;
+    width: 100%;
+    overflow: hidden;
+    flex-direction: column;
+    padding: 5rem 3rem;
+    gap: 3rem;
+}
+
+.menu h1 {
+    font-size: 2.5rem;
+    font-weight: 900;
+}
+
+.menu .menu-list {
+    display: flex;
+    width: 100%;
+    gap: 1.1rem;
+}
+
+.menu-list div img {
+    width: 90%;
+}
+
+.menu-list .form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 1.4rem;
+    padding: 1.7rem;
+    background-color: #FBF6F8;
+    border-radius: 30px;
+}
+
+.menu-list div h1 {
+    font-size: 1.6rem;
+    align-self: flex-start;
+    font-weight: 900;
+}
+
+.menu div p {
+    line-height: 1.5rem;
+    letter-spacing: 1px;
+    color: rgb(81, 80, 80);
+}
+
+.menu-list .price2 h1 {
+    font-size: 1.0rem;
+    padding: 10px 20px;
+    border-radius: 10px;
+    color: white;
+    cursor: pointer;
+    background-color: rgb(254, 57, 57);
+}
+
+.menu-list .price2 button {
+    background-color: transparent;
+    border: none;
+    color: black;
+    font-size: small;
+    font-weight: 900;
+    cursor: pointer;
+    /* border: 2px solid red; */
+}
+
+.menu-list .price2 {
+    width: 100%;
+    display: flex;
+
+    justify-content: space-between;
+    align-items: center;
+}
+
+.about-first {
+    font-size: 5rem;
+    font-weight: 100;
+    color: red;
+}
+
+.about-section .about-last {
+    color: black;
+    font-weight: 1000;
+
+}
+
+.images-section {
+    width: 100%;
+    padding: 3.5rem 1rem;
+    display: flex;
+
+}
+
+.images-section img {
+    width: 25%;
+}
+
+.footer {
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    padding: 8rem 2rem;
+    justify-content: space-between;
+    background-color: rgb(228, 226, 226);
+
+}
+
+.footer .title,
+.contact-us,
+.subscribe {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    padding: 2rem 2rem;
+    width: 32%;
+}
+
+.footer .title p {
+    letter-spacing: 0rem;
+    line-height: 2rem;
+}
+
+.footer .title div {
+    display: flex;
+    width: 100%;
+}
+
+.footer .subscribe {
+    align-items: center;
+}
+
+.footer .subscribe button,
+input {
+    align-self: center;
+    padding: 15px 10px;
+    width: 100%;
+    background-color: rgb(254, 57, 57);
+    color: white;
+    font-size: 1rem;
+    border-radius: 30px;
+}
+.footer .subscribe button{
+    cursor: pointer;
+    transition: 0.7s ease;
+}
+.footer button:hover{
+    background-color: white;
+    color: black;
+    border:0.1px solid black;
+}
+
+.footer .subscribe input {
+    background-color: white;
+    color: gray;
+    font-size: 0.9rem;
+
+    background-color: rgb(227, 224, 224);
+    text-align: center;
+}
+
+.footer p {
+    color: rgb(100, 100, 100);
+}
+
+@keyframes menus {
+    from{
+       opacity: 0.5;
+       transform: translateY(-50px);
+    }
+    to{
+       opacity :1;
+       transform: translateY(0px);
+    }
+}
+
+
+@media screen and (max-width : 900px){
+    html{
+        font-size: 10px;
+        padding: 0rem;
+    }
+    .about-section,.special-offers .both{
+        flex-direction: column;
+    }
+    .nav .menu-list{
+        display: block;
+    }
+    .about-section .image,.about,.special-offers .both .left,.right{
+        width: 100%;
+    }
+    .amazing-offer{
+        grid-template-columns: 1fr;
+    }
+    
+    .amazing-offer .down{
+        display: flex;
+        flex-direction: column-reverse;
+    }
+    .amazing-offer .down-1{
+        display: flex;
+        flex-direction: column;
+    }
+    .right{
+        grid-template-columns: 1fr 1fr;
+        justify-content: center;      
+    }
+    .nav{
+        /* border: 2px solid red; */
+        justify-content: space-between;
+    }
+    .menu .menu-list{
+        display:grid;
+        grid-template-columns: 1fr 1fr;
+    }
+    .images-section{
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+    }
+    .images-section img{
+        width: 100%;
+    }
+    .nav{
+        flex-direction: row;
+        padding-left: 30px;
+        padding-right: 30px;
+    }
+    .nav div{
+        display: none;
+    }
+    .footer{
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+       padding: 0;
+       font-size: large;
+    }
+    .list{
+        display: flex;
+        /* border: 2px solid red; */
+    }
+    .nav .list a{
+        color: white;
+        font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+        font-size: 2rem;
+        border-bottom: 1px solid gray;
+        width: 100%;
+        text-align: center;
+        padding-bottom: 10px;
+    }
+    .nav .list a:hover{
+        color: rgb(161, 159, 159);
+    }
+    
+    .menu-list:has(#menu:checked) ~ .list{
+       position: fixed;
+       display: flex;
+       flex-direction: column;
+       top: 7.26rem;
+       width: 100%;
+       margin-left: -30px;
+       /* border: 2px solid red; */
+      padding: 2rem 0rem 0rem 0rem;
+       background-color: rgb(56, 54, 54);
+       animation: menus 0.2s ease-in-out;
+    }
+    .menu-list label{
+        cursor: pointer;
+    }
+    .menu-list label:hover{
+        color: rgb(254, 57, 57);
+    }
+}
+
+@media screen and (max-width : 650px){
+   .menu .menu-list{
+    display: grid;
+   row-gap: 40px;
+  grid-template-columns: 1fr;
+   }
+   .both .right{
+     display: grid;
+   row-gap: 40px;
+  grid-template-columns: 1fr;
+  padding: 1rem;
+   }
+   .footer{
+    font-size: medium;
+   }
+   .right div{
+    padding: 10px 0px;
+   }
+   .container{
+    padding: 0px;
+    margin: 0px;
+
+   }
+   .container .nav h1{
+    font-size: 3rem;
+   }
+   .hero{
+    margin-top: 50px;
+   }
+   .menu-list .form img{
+    width: 20rem;
+   }
+} 
+
